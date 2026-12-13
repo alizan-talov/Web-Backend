@@ -15,7 +15,15 @@ bmi-calculator/
 │   └── style.css
 ├── utils/
 │   └── bmi.js
+├── .gitignore
 ├── server.js
 ├── package-lock.json
 ├── package.json
 └── README.md
+
+## Project Structure
+
+![step 1: setup](step1-setup.png)
+![step 2: form](step2-form.png)
+![step 3: result](step3-result.png)
+![step 4: error](step4-error.png)
