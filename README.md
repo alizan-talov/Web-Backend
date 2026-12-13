@@ -22,7 +22,7 @@ bmi-calculator/
 └── README.md
 ```
 
-## Project Structure
+## Screenshots
 
 ![step 1: setup](screenshots/step1-setup.png)
 ![step 2: form](screenshots/step2-form.png)
